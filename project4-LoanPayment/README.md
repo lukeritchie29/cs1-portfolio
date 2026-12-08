@@ -1,6 +1,6 @@
 # Loan Payment
 
-## This Program Take in Information to form an Amorization Table
+## This Program Takes in Information to form an Amorization Table
 
 ## Skills Practiced
 
