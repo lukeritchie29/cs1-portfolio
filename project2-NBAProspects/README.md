@@ -21,6 +21,8 @@
 
 ## Author
 - Created by Luke Ritchie as part of my Computer Science 1 course-work
+
+## Preview
 <img width="688" height="325" alt="Screenshot 2026-12-09 100618" src="https://github.com/user-attachments/assets/77fca21d-f5bb-4391-9f95-791bdd4087f7" />
 
 
