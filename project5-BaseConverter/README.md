@@ -20,3 +20,7 @@
 
 ## Author
 - Created by Luke Ritchie as part of my Computer Science 1 course-work
+
+## Preview
+<img width="597" height="207" alt="Screenshot 2026-12-09 101407" src="https://github.com/user-attachments/assets/0dd6338d-0cd9-49a0-a2df-321e82ee2820" />
+
