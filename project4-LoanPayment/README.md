@@ -22,5 +22,6 @@
 - Created by Luke Ritchie as part of my Computer Science 1 course-work
 
 ## Preview
-<img width="603" height="388" alt="Screenshot 2026-12-09 100934" src="https://github.com/user-attachments/assets/8a49b9bf-7a9d-4788-9e6c-f4408904e4a6" />
+<img width="587" height="505" alt="Screenshot 2026-12-09 101216" src="https://github.com/user-attachments/assets/2877c815-bb0b-44ba-b747-f6602ab03495" />
+
 
